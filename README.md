@@ -1,29 +1,23 @@
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=23F709&center=true&vCenter=true&width=680&lines=bqdzcl%20~%20reverse%20engineering;%24%20cat%20skills.txt;%24%20objdump%20-d%20./target;%24%20echo%20%22still%20learning%22" alt="typing" />
+</p>
 
-  <h1>bqdzcl</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white&style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" />
+  <img src="https://img.shields.io/badge/x86--64-FF6B6B?logo=intel&logoColor=white&style=flat-square" />
+  <img src="https://img.shields.io/badge/GDB-1F1F1F?logo=gnu&logoColor=white&style=flat-square" />
+</p>
 
-  **正向开发 · 逆向分析 · 在路上**
+<p align="center">
+  <sub>绿色是终端色，打字机循环播放：身份 → 技能文件 → 反汇编 → 状态</sub>
+</p>
 
-  喜欢拆开看它怎么跑，也喜欢重新搭起来
+---
 
-  <p>
-    <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white&style=flat-square" />
-    <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square" />
-    <img src="https://img.shields.io/badge/GDB-1F1F1F?logo=gnu&logoColor=white&style=flat-square" />
-    <img src="https://img.shields.io/badge/IDA-5C2D91?logo=hackthebox&logoColor=white&style=flat-square" />
-  </p>
-
-  <img src="https://github-readme-stats.vercel.app/api?username=bqdzcl&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" alt="stats" />
-
-</div>
-
-**🔭 正在琢磨** — 汇编、栈帧、PE/ELF 结构
-**🌱 工具链** — GDB · pwndbg · Ghidra · Radare2
-**🎯 目标** — 独立还原一个程序，写下完整 Write-up
+**琢磨中** — 汇编 · 栈帧 · PE/ELF 结构
+**工具链** — GDB · pwndbg · Ghidra · Radare2
+**目标** — 独立还原一个程序，写下完整 Write-up
 
 **📂 [rev-notes](https://github.com/bqdzcl/rev-notes)** — 逆向学习笔记
 **📂 [ctf-writeups](https://github.com/bqdzcl/ctf-writeups)** — CTF 解题记录
-
-<p align="center">
-  <sub>从看不懂汇编，到看得懂</sub>
-</p>
